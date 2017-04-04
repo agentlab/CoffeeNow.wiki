@@ -27,3 +27,7 @@ https://github.com/windy1/google-places-api-java
 9. [Кирилл Пилипенко] Trackcar с его помощью находить людей, которые рядом.
 
 10. [Чипак Егор] [Последовательность действий] Алгоритм, который из набора решений выбирает последовательность действий, если неподалеку появился пользователь-друг
+
+https://github.com/agentlab/CoffeeNow/wiki/Home/images/Компоненты - система.png
+http://topfonpack.ru/uploads/images/a/n/t/antarktida_kartinki_4.jpg
+<img src="https://github.com/agentlab/CoffeeNow/wiki/Home/images/Компоненты - система.png">
